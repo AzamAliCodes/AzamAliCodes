@@ -1,102 +1,48 @@
-## Hi there 👋, I'm Azam Ali <img src="https://github.com/images/mona-whisper.gif" width="50">
+<div align="center">
 
-<!--About Me-->
+<pre>
+ █████╗  ███████╗  █████╗  ███╗   ███╗
+██╔══██╗ ╚══███╔╝ ██╔══██╗ ████╗ ████║
+███████║   ███╔╝  ███████║ ██╔████╔██║
+██╔══██║  ███╔╝   ██╔══██║ ██║╚██╔╝██║
+██║  ██║ ███████╗ ██║  ██║ ██║ ╚═╝ ██║
+╚═╝  ╚═╝ ╚══════╝ ╚═╝  ╚═╝ ╚═╝     ╚═╝
+</pre>
 
-## <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 30px> About me
-- 📚 Currently pursuing CSE at [`SRMIST`](https://www.srmist.edu.in/).
-- 👨‍💻 Basically `Tech Enthusiast` Boy who loves to explore
-- 👨‍🎓 I'm a College Student: `Computer Science Engineering` ❤
-
-<br>
-
----
-
-## 🚀 Languages & Tools  
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://www.java.com/en/" target="_blank">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.open-std.org/jtc1/sc22/wg14/" target="_blank">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="50">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://isocpp.org/" target="_blank">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.python.org/" target="_blank">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">Java</td>
-    <td align="center">C</td>
-    <td align="center">C++</td>
-    <td align="center">Python</td>
-  </tr>
-</table>
-
----
-
-## <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width = 30px>  </picture> Github Stats
-
-<!--- stats & Trophy (start) -->
-
-<p align="left">
-  <!--- stats (start) -->
-<table align="left">
-<tr border="none">
-<td width="50%" align="center">
-  <img  align="left"  src="https://github-readme-stats.vercel.app/api?username=AzamAliCodes&theme=dark&show_icons=true&count_private=true" />
-  <br></br>
-  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=AzamAliCodes&theme=dark&hide_border=false" /> 
-</td>
-
-<td width="50%" align="center">
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzamAliCodes&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=7"/>
-</td>
-</tr>
-</table>
-<!--- stats (end) -->
-
-<!--- trophy (start) -->
-
-<div align=left>
-  <a href="https://github.com/ryo-ma/github-profile-trophy" title="Go to Source">
-      <img align="center" width=84% src="https://github-profile-trophy.vercel.app/?username=AzamAliCodes&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" alt="TROPHY" />
-    </a>
 </div>
 
-<!--- trophy (start) -->
-</p>        
-<!--- stats (end) -->
-
-<br>
-
----
-
-## 📌 Connect with me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/azam-ali-373587341" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
+    <img src="./assets/hero-dark.svg" alt="Azam, Full Stack Developer" width="100%" />
+  </picture>
 </p>
 
----
-
-<!-- Profile View Counter -->  
-
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=AzamAliCodes&label=Profile%20Views&color=blue&style=plastic" alt="AzamAliCodes" /> 
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/hud-stack-mobile.svg" />
+    <img src="./assets/hud-stack.svg" alt="Tech stack" width="100%" />
+  </picture>
 </p>
 
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<p align="center">
+  <a href="https://www.linkedin.com/in/AzamAliCodes/" target="_blank" rel="noopener noreferrer"><img src="./assets/link-linkedin.svg" alt="Connect on LinkedIn" height="60" /></a>
+</p>
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
+
+<p align="center">
+  <img src="https://github.com/images/mona-whisper.gif" height="56" align="absmiddle" alt="Mona whispering" />
+  <img src="./assets/stats-title.svg" height="56" align="absmiddle" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=AzamAliCodes&show_icons=true&count_private=true&theme=tokyonight&hide_border=false&border_color=7aa2f7&border_radius=12&bg_color=101016&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&ring_color=7aa2f7&rank_icon=default" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AzamAliCodes&layout=compact&langs_count=7&theme=tokyonight&hide_border=false&border_color=7aa2f7&border_radius=12&bg_color=101016&title_color=7aa2f7&text_color=c0caf5" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AzamAliCodes&theme=tokyonight&hide_border=false&border=7aa2f7&border_radius=12&background=101016&ring=bb9af7&fire=ff9e64&currStreakLabel=7aa2f7&sideLabels=c0caf5&currStreakNum=c0caf5&sideNums=c0caf5&dates=565f89" alt="GitHub streak" />
+</p>
+
+<p align="center"><img src="./assets/footer.svg" alt="" width="100%" /></p>
